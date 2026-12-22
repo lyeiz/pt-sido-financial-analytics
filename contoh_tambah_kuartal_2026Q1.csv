@@ -1,0 +1,2 @@
+ticker,company,year,quarter,net_sales,cost_of_goods_sold,gross_profit,operating_profit,net_income,total_assets,total_liabilities,total_equity,operating_cash_flow,unit,source_document,source_page_note
+SIDO,PT Industri Jamu dan Farmasi Sido Muncul Tbk,2026,Q1,845000,-390000,455000,315000,255000,3820000,420000,3400000,310000,IDR million,SIMULASI_DEMO_Q1-2026.csv,Data simulasi khusus untuk demo fitur upload CSV Monitoring Berkala
