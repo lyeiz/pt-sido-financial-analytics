@@ -112,8 +112,8 @@ This analysis addresses five core financial performance questions based on offic
 
 ### 1. Clone Repository & Install Dependencies
 ```bash
-git clone https://github.com/lyeiz/Analyst-Data-PT-Sido.git
-cd Analyst-Data-PT-Sido
+git clone https://github.com/lyeiz/pt-sido-financial-analytics.git
+cd pt-sido-financial-analytics
 pip install -r requirements.txt
 ```
 
